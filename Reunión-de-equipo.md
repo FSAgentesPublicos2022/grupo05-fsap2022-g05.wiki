@@ -1,0 +1,1 @@
+04/10/22: Se revisaron cambios realizados en el repositorio y se adhiere al main. Se revisó y se ajustó DER. Nos reunimos de 19hs a 20.50hs.
